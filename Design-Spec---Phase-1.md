@@ -14,6 +14,8 @@ Goals
 * All code must have unit tests
 
 
+Specifics -- design details
+----------
 ### Backup Specifics
 
 * Backup Format: 
