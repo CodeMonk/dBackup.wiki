@@ -1,4 +1,31 @@
-# Design Spec
+Design Spec
+============
+
+General Design Guidelines
+---------------------------
+
+### Code Guidelines / Documentation
+
+TBD
+
+###Class Layout / design
+#### dJango - Under Construction
+
+#### packages/modules/classes
+
+The utility classes will be organized like this:
+    src
+    └──dbackup
+        ├──Backup.py - High level classes -- interface to webapi
+        ├──FileList.py - Classes / functions dealing with producing a list of files.
+        ├──Destination.py - Classes / Functions dealing with writing out the backup
+
+* Right now, unit tests are text to the class files (test_Backup.py), but they need to be moved to a test directory.
+* I don't like the name of the modules.  Destination sounds like it should be backup.  Maybe Backup.py should be frontend?
+* Don't know where django stuff should live -- maybe source/dJango/site?  source/site?
+
+
+
 
 ## Phase 1 dBackup Specs
 Moved to another page -- [[Design Spec - Phase 1]]
@@ -7,6 +34,8 @@ Moved to another page -- [[Design Spec - Phase 1]]
 * Handle backups from multiple machines from one front end.
 * Scheduling
 * Detailed backup / restore reporting
+
+
 
 ## kBackup Specs
 * Archive format and compression method as well as other parameters get detected automatically during restore or verify operation. You do not need to know how you created the archive, KBACKUP will find it out for you.
