@@ -1,7 +1,7 @@
 # Design Spec
 
 ## Phase 1 dBackup Specs
-Moved to another page -- <Design-Spec---Phase-1>
+Moved to another page -- <http://github.com/CodeMonk/dBackup/wiki/Design-Spec---Phase-1>
 
 ## Phase 2 dBackup Specs
 * Handle backups from multiple machines from one front end.
