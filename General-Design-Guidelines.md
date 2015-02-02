@@ -75,10 +75,12 @@ Under Construction
 The utility classes will be organized like this:
 
         src
-        └──dbackup
-            ├──Backup.py - High level classes -- interface to webapi
-            ├──FileList.py - Classes / functions dealing with producing a list of files.
-            ├──Destination.py - Classes / Functions dealing with writing out the backup
+        ├──dbackup
+        |   ├──Backup.py - High level classes -- interface to webapi
+        |   ├──FileList.py - Classes / functions dealing with producing a list of files.
+        |   ├──Destination.py - Classes / Functions dealing with writing out the backup
+        └──gui
+            ├──SomeFile.py -- Some gui class file
 
 * Right now, unit tests are text to the class files (test_Backup.py), but they need to be moved to a test directory.
 * I don't like the name of the modules.  Destination sounds like it should be backup.  Maybe Backup.py should be frontend?
