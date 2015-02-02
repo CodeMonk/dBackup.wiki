@@ -86,4 +86,9 @@ The utility classes will be organized like this:
 * I don't like the name of the modules.  Destination sounds like it should be backup.  Maybe Backup.py should be frontend?
 * Don't know where django stuff should live -- maybe source/dJango/site?  source/site?
 
+That way, the python for scripts and gui, etc looks like this:
+
+        from dbackup.Backup import Engine
+        from dbackup.Destination import something
+
 
